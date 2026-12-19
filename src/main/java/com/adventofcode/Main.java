@@ -1,6 +1,7 @@
 package com.adventofcode;
 
 import com.adventofcode.problems.*;
+import com.adventofcode.problems2026.ThreeMostFrequentNumbers;
 
 import java.util.HashMap;
 import java.util.Map;
@@ -26,6 +27,7 @@ public class Main {
         AdventOfCodeMap.put(10, new JoltageConfigurationProblem(useDefaultIfNull(filename, "dfs.txt"), useExample));
         AdventOfCodeMap.put(11, new DirectedGraph(useDefaultIfNull(filename, "directedgraph.txt"), useExample));
         AdventOfCodeMap.put(12, new FittingShapesInRectangle(useDefaultIfNull(filename, "fitshapes.txt"), useExample));
+        AdventOfCodeMap.put(13, new ThreeMostFrequentNumbers(useDefaultIfNull(filename, "threeids.txt"), useExample));
         return AdventOfCodeMap;
     }
 
@@ -44,7 +46,7 @@ public class Main {
         var filename = args.length > 1 ? args[1] : null;
         var useExample = args.length > 2 && Boolean.parseBoolean(args[2]);
 
-        day = 12;
+        day = 13;
         useExample = true;
         var problem = AOC_DAY_TO_PROBLEM(filename, useExample).get(day);
 
