@@ -47,7 +47,7 @@ public class Main {
         var useExample = args.length > 2 && Boolean.parseBoolean(args[2]);
 
         day = 13;
-        useExample = true;
+        useExample = false;
         var problem = AOC_DAY_TO_PROBLEM(filename, useExample).get(day);
 
         System.out.println("Part1:\t" + timeFunction((t) -> problem.solvePart1()));
