@@ -8,6 +8,7 @@ import java.io.InputStream;
 import java.nio.charset.StandardCharsets;
 import java.util.*;
 
+// https://adventofcode.com/2026/day/1
 public class ThreeMostFrequentNumbers extends AdventOfCode {
 
     public ThreeMostFrequentNumbers(String filename, boolean useExample) {
